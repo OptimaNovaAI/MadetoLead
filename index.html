@@ -1,0 +1,820 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Made to Lead x OptimaNova AI | Partnership Proposal</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Source+Sans+Pro:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --gold: #C4A052;
+            --gold-light: #D4B872;
+            --navy: #1a2744;
+            --navy-light: #2a3a5a;
+            --cream: #FAF8F5;
+            --charcoal: #2D3436;
+            --white: #FFFFFF;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Source Sans Pro', sans-serif;
+            background: var(--cream);
+            color: var(--charcoal);
+            line-height: 1.7;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, var(--navy) 0%, var(--navy-light) 100%);
+            padding: 80px 40px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23C4A052' fill-opacity='0.05'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+            opacity: 0.5;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 1;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .partnership-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 20px;
+            background: rgba(255,255,255,0.1);
+            border: 1px solid var(--gold);
+            border-radius: 50px;
+            padding: 12px 30px;
+            margin-bottom: 40px;
+        }
+
+        .partnership-badge span {
+            color: var(--gold);
+            font-weight: 600;
+            font-size: 14px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        .partnership-badge .divider {
+            width: 1px;
+            height: 20px;
+            background: var(--gold);
+            opacity: 0.5;
+        }
+
+        .hero h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 52px;
+            font-weight: 700;
+            color: var(--white);
+            margin-bottom: 20px;
+            line-height: 1.2;
+        }
+
+        .hero h1 span {
+            color: var(--gold);
+        }
+
+        .hero-subtitle {
+            font-size: 20px;
+            color: rgba(255,255,255,0.8);
+            max-width: 600px;
+            margin: 0 auto 40px;
+        }
+
+        .hero-date {
+            color: var(--gold-light);
+            font-size: 14px;
+            letter-spacing: 1px;
+        }
+
+        /* Navigation Tabs */
+        .nav-tabs {
+            display: flex;
+            justify-content: center;
+            gap: 0;
+            background: var(--white);
+            padding: 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 20px rgba(0,0,0,0.08);
+        }
+
+        .nav-tab {
+            padding: 20px 40px;
+            font-weight: 600;
+            color: var(--charcoal);
+            cursor: pointer;
+            border-bottom: 3px solid transparent;
+            transition: all 0.3s ease;
+            font-size: 15px;
+        }
+
+        .nav-tab:hover {
+            color: var(--gold);
+        }
+
+        .nav-tab.active {
+            color: var(--navy);
+            border-bottom-color: var(--gold);
+            background: var(--cream);
+        }
+
+        /* Content Sections */
+        .section {
+            display: none;
+            animation: fadeIn 0.5s ease;
+        }
+
+        .section.active {
+            display: block;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 60px 40px;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .section-header h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 38px;
+            color: var(--navy);
+            margin-bottom: 15px;
+        }
+
+        .section-header p {
+            color: #666;
+            font-size: 18px;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        /* Vision Section */
+        .vision-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            margin-top: 40px;
+        }
+
+        .vision-card {
+            background: var(--white);
+            border-radius: 16px;
+            padding: 40px;
+            box-shadow: 0 4px 30px rgba(0,0,0,0.06);
+            border: 1px solid #eee;
+        }
+
+        .vision-card h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 24px;
+            color: var(--navy);
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .vision-card h3 .icon {
+            width: 50px;
+            height: 50px;
+            background: linear-gradient(135deg, var(--gold) 0%, var(--gold-light) 100%);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+        }
+
+        .vision-card p {
+            color: #555;
+            line-height: 1.8;
+        }
+
+        .quote-block {
+            background: linear-gradient(135deg, var(--navy) 0%, var(--navy-light) 100%);
+            border-radius: 16px;
+            padding: 50px;
+            margin: 60px 0;
+            text-align: center;
+        }
+
+        .quote-block blockquote {
+            font-family: 'Playfair Display', serif;
+            font-size: 28px;
+            color: var(--white);
+            font-style: italic;
+            line-height: 1.5;
+            margin-bottom: 20px;
+        }
+
+        .quote-block cite {
+            color: var(--gold);
+            font-style: normal;
+            font-size: 16px;
+        }
+
+        /* Deliverables Section */
+        .deliverable-timeline {
+            position: relative;
+            padding-left: 40px;
+        }
+
+        .deliverable-timeline::before {
+            content: '';
+            position: absolute;
+            left: 15px;
+            top: 0;
+            bottom: 0;
+            width: 2px;
+            background: linear-gradient(to bottom, var(--gold), var(--navy));
+        }
+
+        .deliverable-item {
+            position: relative;
+            margin-bottom: 40px;
+            background: var(--white);
+            border-radius: 16px;
+            padding: 30px 40px;
+            box-shadow: 0 4px 30px rgba(0,0,0,0.06);
+            border: 1px solid #eee;
+        }
+
+        .deliverable-item::before {
+            content: '';
+            position: absolute;
+            left: -33px;
+            top: 35px;
+            width: 16px;
+            height: 16px;
+            background: var(--gold);
+            border-radius: 50%;
+            border: 3px solid var(--cream);
+        }
+
+        .deliverable-item h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 22px;
+            color: var(--navy);
+            margin-bottom: 12px;
+        }
+
+        .deliverable-item .tag {
+            display: inline-block;
+            background: var(--cream);
+            color: var(--gold);
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 600;
+            margin-bottom: 15px;
+            border: 1px solid var(--gold);
+        }
+
+        .deliverable-item p {
+            color: #555;
+        }
+
+        /* Pricing Section */
+        .pricing-options {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .pricing-card {
+            background: var(--white);
+            border-radius: 20px;
+            padding: 0;
+            overflow: hidden;
+            box-shadow: 0 10px 50px rgba(0,0,0,0.08);
+            border: 2px solid #eee;
+            transition: all 0.3s ease;
+        }
+
+        .pricing-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 60px rgba(0,0,0,0.12);
+        }
+
+        .pricing-card.featured {
+            border-color: var(--gold);
+        }
+
+        .pricing-header {
+            padding: 35px 40px;
+            background: var(--cream);
+            border-bottom: 1px solid #eee;
+        }
+
+        .pricing-card.featured .pricing-header {
+            background: linear-gradient(135deg, var(--navy) 0%, var(--navy-light) 100%);
+        }
+
+        .pricing-card.featured .pricing-header h3,
+        .pricing-card.featured .pricing-header p {
+            color: var(--white);
+        }
+
+        .pricing-card.featured .pricing-header .price {
+            color: var(--gold);
+        }
+
+        .pricing-header h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 26px;
+            color: var(--navy);
+            margin-bottom: 5px;
+        }
+
+        .pricing-header p {
+            color: #666;
+            font-size: 14px;
+            margin-bottom: 20px;
+        }
+
+        .pricing-header .price {
+            font-size: 42px;
+            font-weight: 700;
+            color: var(--navy);
+        }
+
+        .pricing-header .price span {
+            font-size: 16px;
+            font-weight: 400;
+            opacity: 0.7;
+        }
+
+        .pricing-body {
+            padding: 35px 40px;
+        }
+
+        .pricing-body ul {
+            list-style: none;
+        }
+
+        .pricing-body li {
+            padding: 12px 0;
+            border-bottom: 1px solid #f0f0f0;
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            color: #444;
+        }
+
+        .pricing-body li:last-child {
+            border-bottom: none;
+        }
+
+        .pricing-body li::before {
+            content: '✓';
+            color: var(--gold);
+            font-weight: bold;
+            flex-shrink: 0;
+        }
+
+        .recommend-badge {
+            background: var(--gold);
+            color: var(--navy);
+            font-size: 11px;
+            font-weight: 700;
+            padding: 6px 16px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            position: absolute;
+            top: 0;
+            right: 30px;
+            border-radius: 0 0 8px 8px;
+        }
+
+        /* Team Section */
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .team-card {
+            background: var(--white);
+            border-radius: 16px;
+            padding: 35px;
+            text-align: center;
+            box-shadow: 0 4px 30px rgba(0,0,0,0.06);
+            border: 1px solid #eee;
+        }
+
+        .team-avatar {
+            width: 100px;
+            height: 100px;
+            background: linear-gradient(135deg, var(--gold) 0%, var(--gold-light) 100%);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 36px;
+            margin: 0 auto 20px;
+        }
+
+        .team-card h4 {
+            font-family: 'Playfair Display', serif;
+            font-size: 20px;
+            color: var(--navy);
+            margin-bottom: 5px;
+        }
+
+        .team-card .role {
+            color: var(--gold);
+            font-size: 14px;
+            font-weight: 600;
+            margin-bottom: 15px;
+        }
+
+        .team-card p {
+            color: #666;
+            font-size: 14px;
+        }
+
+        /* CTA Section */
+        .cta-section {
+            background: linear-gradient(135deg, var(--navy) 0%, var(--navy-light) 100%);
+            padding: 80px 40px;
+            text-align: center;
+        }
+
+        .cta-section h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 42px;
+            color: var(--white);
+            margin-bottom: 20px;
+        }
+
+        .cta-section p {
+            color: rgba(255,255,255,0.8);
+            font-size: 18px;
+            max-width: 600px;
+            margin: 0 auto 40px;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background: var(--gold);
+            color: var(--navy);
+            padding: 18px 50px;
+            font-size: 16px;
+            font-weight: 700;
+            text-decoration: none;
+            border-radius: 50px;
+            transition: all 0.3s ease;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .cta-button:hover {
+            background: var(--gold-light);
+            transform: translateY(-2px);
+            box-shadow: 0 10px 30px rgba(196, 160, 82, 0.3);
+        }
+
+        /* FAQ Section */
+        .faq-item {
+            background: var(--white);
+            border-radius: 12px;
+            margin-bottom: 15px;
+            overflow: hidden;
+            box-shadow: 0 2px 15px rgba(0,0,0,0.04);
+            border: 1px solid #eee;
+        }
+
+        .faq-question {
+            padding: 25px 30px;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-weight: 600;
+            color: var(--navy);
+        }
+
+        .faq-question:hover {
+            background: var(--cream);
+        }
+
+        .faq-question::after {
+            content: '+';
+            font-size: 24px;
+            color: var(--gold);
+            transition: transform 0.3s ease;
+        }
+
+        .faq-item.open .faq-question::after {
+            transform: rotate(45deg);
+        }
+
+        .faq-answer {
+            padding: 0 30px;
+            max-height: 0;
+            overflow: hidden;
+            transition: all 0.3s ease;
+        }
+
+        .faq-item.open .faq-answer {
+            padding: 0 30px 25px;
+            max-height: 500px;
+        }
+
+        .faq-answer p {
+            color: #555;
+        }
+
+        /* Responsive */
+        @media (max-width: 900px) {
+            .hero h1 { font-size: 36px; }
+            .vision-grid, .pricing-options { grid-template-columns: 1fr; }
+            .team-grid { grid-template-columns: 1fr; }
+            .nav-tabs { flex-wrap: wrap; }
+            .nav-tab { flex: 1 1 50%; text-align: center; }
+        }
+    </style>
+</head>
+<body>
+    <section class="hero">
+        <div class="hero-content">
+            <div class="partnership-badge">
+                <span>Made to Lead</span>
+                <div class="divider"></div>
+                <span>OptimaNova AI</span>
+            </div>
+            <h1>AI-Powered <span>Leadership Development</span></h1>
+            <p class="hero-subtitle">A strategic partnership to amplify your coaching impact, scale your programs, and transform how emerging leaders grow.</p>
+            <p class="hero-date">Partnership Proposal | January 2026</p>
+        </div>
+    </section>
+
+    <nav class="nav-tabs">
+        <div class="nav-tab active" data-section="vision">The Vision</div>
+        <div class="nav-tab" data-section="deliverables">Deliverables</div>
+        <div class="nav-tab" data-section="investment">Investment</div>
+        <div class="nav-tab" data-section="team">Your Team</div>
+        <div class="nav-tab" data-section="faq">FAQ</div>
+    </nav>
+
+    <!-- Vision Section -->
+    <section id="vision" class="section active">
+        <div class="container">
+            <div class="section-header">
+                <h2>Why This Partnership</h2>
+                <p>Made to Lead transforms emerging professionals into confident leaders. OptimaNova brings AI that amplifies human potential without replacing the human touch.</p>
+            </div>
+
+            <div class="vision-grid">
+                <div class="vision-card">
+                    <h3><span class="icon">🎯</span> The Challenge</h3>
+                    <p>Your cohorts are growing. Your impact is expanding. But the personalized attention that makes Made to Lead special takes time you don't have. How do you scale transformation without diluting it?</p>
+                </div>
+                <div class="vision-card">
+                    <h3><span class="icon">✨</span> The Opportunity</h3>
+                    <p>AI that extends your coaching presence between sessions. Automated systems that handle administrative burden. Tools that let you focus on what only you can do: inspire, challenge, and transform.</p>
+                </div>
+                <div class="vision-card">
+                    <h3><span class="icon">🤝</span> Why OptimaNova</h3>
+                    <p>We specialize in AI for mission-driven organizations. We understand that your work is deeply human. We build technology that amplifies your impact, not replaces your wisdom. And as a fellow Black-owned business, we share your commitment to elevating underrepresented leaders.</p>
+                </div>
+                <div class="vision-card">
+                    <h3><span class="icon">🚀</span> The Result</h3>
+                    <p>More personalized support for every participant. More time for you to do transformative work. A model for AI-enhanced leadership development that positions Made to Lead at the forefront of the industry.</p>
+                </div>
+            </div>
+
+            <div class="quote-block">
+                <blockquote>"The best technology doesn't replace human connection. It creates more space for it."</blockquote>
+                <cite>— The OptimaNova Philosophy</cite>
+            </div>
+        </div>
+    </section>
+
+    <!-- Deliverables Section -->
+    <section id="deliverables" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2>What We'll Build Together</h2>
+                <p>Four AI-powered systems designed specifically for Made to Lead's unique approach to leadership development.</p>
+            </div>
+
+            <div class="deliverable-timeline">
+                <div class="deliverable-item">
+                    <span class="tag">Core Deliverable</span>
+                    <h3>AI Coaching Companion</h3>
+                    <p>A custom AI assistant trained on Made to Lead's methodology, frameworks, and voice. Available 24/7 to participants for reflection prompts, accountability check-ins, and reinforcement of key concepts between sessions. It knows your curriculum. It speaks in your tone. It extends your presence without replacing it.</p>
+                </div>
+
+                <div class="deliverable-item">
+                    <span class="tag">Automation</span>
+                    <h3>Feedback Loop Engine</h3>
+                    <p>Automated collection, analysis, and synthesis of participant feedback. Pre-session pulse checks, post-session reflections, and mid-program assessments. All compiled into actionable insights you can review in minutes, not hours. Real-time understanding of where each participant is on their journey.</p>
+                </div>
+
+                <div class="deliverable-item">
+                    <span class="tag">Engagement</span>
+                    <h3>Alumni Activation System</h3>
+                    <p>Keep graduates connected and engaged long after their cohort ends. Automated milestone celebrations, curated content delivery, peer connection facilitation, and re-engagement campaigns. Your community grows stronger over time, automatically.</p>
+                </div>
+
+                <div class="deliverable-item">
+                    <span class="tag">Innovation</span>
+                    <h3>Scenario Simulation Lab</h3>
+                    <p>AI-powered role-play scenarios for practicing difficult conversations, negotiations, and leadership moments. Participants can practice giving feedback, navigating conflict, or presenting to executives in a safe, responsive environment before facing the real thing.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Investment Section -->
+    <section id="investment" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Investment Options</h2>
+                <p>Choose the path that matches where you are and where you want to go.</p>
+            </div>
+
+            <div class="pricing-options">
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3>Pilot Partnership</h3>
+                        <p>Perfect for testing with your Lenovo CPLD cohort or new March group</p>
+                        <div class="price">$12,500 <span>one-time</span></div>
+                    </div>
+                    <div class="pricing-body">
+                        <ul>
+                            <li>8-week implementation timeline</li>
+                            <li>AI Coaching Companion (core build)</li>
+                            <li>Feedback Loop Engine (basic automation)</li>
+                            <li>One cohort deployment</li>
+                            <li>Weekly optimization calls</li>
+                            <li>Full documentation and training</li>
+                            <li>30-day post-launch support</li>
+                            <li>Pathway to scale (retainer discount)</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="pricing-card featured" style="position: relative;">
+                    <div class="recommend-badge">Recommended</div>
+                    <div class="pricing-header">
+                        <h3>Strategic Partnership</h3>
+                        <p>Full system build plus ongoing optimization and expansion</p>
+                        <div class="price">$22,500 <span>+ $2,500/mo retainer</span></div>
+                    </div>
+                    <div class="pricing-body">
+                        <ul>
+                            <li>Everything in Pilot, plus:</li>
+                            <li>All four AI systems fully built</li>
+                            <li>Unlimited cohort deployment</li>
+                            <li>Alumni Activation System</li>
+                            <li>Scenario Simulation Lab</li>
+                            <li>Quarterly optimization sprints</li>
+                            <li>Priority support and enhancements</li>
+                            <li>Co-marketing as AI innovation case study</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section id="team" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Your OptimaNova Team</h2>
+                <p>Dedicated experts who understand mission-driven work and AI implementation.</p>
+            </div>
+
+            <div class="team-grid">
+                <div class="team-card">
+                    <div class="team-avatar">JP</div>
+                    <h4>Joe Paul</h4>
+                    <p class="role">CEO & Strategic Lead</p>
+                    <p>Former Executive Director of Alpha Phi Alpha Fraternity. Raised $5M as CEO of Byte Back. Understands leadership development from the inside.</p>
+                </div>
+                <div class="team-card">
+                    <div class="team-avatar">BC</div>
+                    <h4>Braxton Canady</h4>
+                    <p class="role">Chief AI & Data Scientist</p>
+                    <p>Architects the AI systems that power our client transformations. Expert in building custom AI solutions that feel human.</p>
+                </div>
+                <div class="team-card">
+                    <div class="team-avatar">WL</div>
+                    <h4>Wing Li</h4>
+                    <p class="role">Implementation Partner</p>
+                    <p>Your dedicated guide through the 8-week implementation. Weekly calls, milestone management, and hands-on support.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Common Questions</h2>
+                <p>Everything you need to know about our partnership.</p>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">Will AI replace the human connection that makes Made to Lead special?</div>
+                <div class="faq-answer">
+                    <p>Absolutely not. Our philosophy is that AI should amplify human connection, not replace it. The AI Coaching Companion reinforces your methodology between sessions. It extends your presence. But the transformative moments, the breakthroughs, the real coaching? That's still you. AI handles the scale. You provide the soul.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">How long until we see results?</div>
+                <div class="faq-answer">
+                    <p>The pilot program runs 8 weeks. By week 4, you'll have a working AI Coaching Companion and Feedback Loop Engine. By week 8, both systems are fully deployed with your cohort. Most clients see immediate time savings (3-5 hours per week on feedback processing alone) and participant engagement increases within the first month.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">What if our needs change as we scale?</div>
+                <div class="faq-answer">
+                    <p>That's why we offer the retainer option. The strategic partnership includes quarterly optimization sprints where we refine, expand, and evolve your AI systems based on what you're learning. As Made to Lead grows, your AI infrastructure grows with it.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">How do you ensure the AI reflects Made to Lead's voice and values?</div>
+                <div class="faq-answer">
+                    <p>We build custom. Every prompt, every response, every interaction is trained on your specific methodology, language, and approach. We spend the first two weeks of any engagement deeply understanding your philosophy. The result is AI that sounds like Made to Lead, not like generic tech.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">Is participant data secure?</div>
+                <div class="faq-answer">
+                    <p>Completely. We use enterprise-grade security with SOC 2 compliant infrastructure. All data is encrypted in transit and at rest. We can implement on your preferred platform or ours. And we never train public AI models on your proprietary information.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <h2>Ready to Scale Your Impact?</h2>
+        <p>Let's discuss which partnership option makes sense for where Made to Lead is heading in 2026.</p>
+        <a href="mailto:joepaul@optimanova.ai?subject=Made%20to%20Lead%20Partnership%20Discussion&body=Hi%20Joe%2C%0A%0AI%27ve%20reviewed%20the%20proposal%20and%20I%27d%20love%20to%20discuss%20next%20steps.%0A%0A" class="cta-button">Schedule a Conversation</a>
+    </section>
+
+    <script>
+        // Tab Navigation
+        document.querySelectorAll('.nav-tab').forEach(tab => {
+            tab.addEventListener('click', () => {
+                document.querySelectorAll('.nav-tab').forEach(t => t.classList.remove('active'));
+                document.querySelectorAll('.section').forEach(s => s.classList.remove('active'));
+                tab.classList.add('active');
+                document.getElementById(tab.dataset.section).classList.add('active');
+            });
+        });
+
+        // FAQ Accordion
+        document.querySelectorAll('.faq-question').forEach(question => {
+            question.addEventListener('click', () => {
+                question.parentElement.classList.toggle('open');
+            });
+        });
+    </script>
+</body>
+</html>
